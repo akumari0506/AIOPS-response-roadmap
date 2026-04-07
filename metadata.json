@@ -1,0 +1,5 @@
+{
+  "name": "New Relic SRE Agent Retrospectives",
+  "description": "Automated incident retrospective generation and management system integrated with ServiceNow and Slack.",
+  "requestFramePermissions": []
+}
